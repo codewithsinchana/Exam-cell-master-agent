@@ -88,7 +88,7 @@ The system generates commonly required examination documents in structured, prin
 
 All generated documents follow a consistent college letterhead format.
 
-### 2.5 Centralized Dashboard
+### 2.5 Centralized Dashboard : 
 
 The application provides a centralized interface to access examination planning features.
 
