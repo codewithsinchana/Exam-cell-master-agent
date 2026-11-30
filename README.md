@@ -103,7 +103,7 @@ Users can navigate between timetable scheduling, seating arrangements, faculty d
 
 ---
 
-## 3. How the Agent Works
+## 3. How the Agent Works : 
 
 The Exam Cell Master Agent follows a structured workflow to coordinate examination activities.
 
