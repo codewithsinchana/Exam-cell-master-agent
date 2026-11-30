@@ -137,7 +137,7 @@ Users can review the generated outputs, print examination documents and export s
 
 ---
 
-## 4. Preloaded CIE-2 Timetable
+## 4. Preloaded CIE-2 Timetable : 
 
 The application comes with a preloaded CIE-2 examination timetable for the 5th semester, November 2026.
 
