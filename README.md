@@ -63,8 +63,8 @@ The project focuses on improving administrative efficiency, reducing repetitive 
 - Provides a USN-based student search facility.
 - Displays room-wise bench and seating layouts.
 - Generates printable seating arrangement sheets.
-
-### 2.3 Faculty Invigilation Management
+ 
+### 2.3 Faculty Invigilation Management : 
 
 - Assigns two invigilators per examination room.
 - Allocates one reliever for each examination paper.
