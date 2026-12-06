@@ -33,7 +33,7 @@ The system processes the configured examination information and organizes the re
  
 ---
 
-## 1. Overview : 
+## 1. Overview :  
 
 Examination cell activities involve several administrative tasks, including preparing examination timetables, allocating students to examination rooms, assigning faculty members for invigilation and generating official examination documents.
 
