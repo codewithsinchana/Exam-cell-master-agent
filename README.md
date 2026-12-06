@@ -2,7 +2,7 @@
 
 ### Intelligent Examination Planning and Management System :
 
-A centralized, browser-based examination management application designed for the Department of Computer Science and Engineering (Cyber Security), Dayananda Sagar College of Engineering.
+A centralized, browser-based examination management application designed for the Department of Computer Science and Engineering (Cyber Security), Dayananda Sagar College of Engineering. 
 
 The **Exam Cell Master Agent** simplifies examination administration by bringing timetable generation, student seating arrangements, faculty invigilation allocation and examination documentation into a single platform.
 
