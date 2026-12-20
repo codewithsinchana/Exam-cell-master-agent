@@ -10,7 +10,7 @@ Instead of manually preparing multiple examination documents, users can simply e
 
 **"Plan the CIE-2 for 5th sem"** :  
 
-The system processes the configured examination information and organizes the required examination schedules, seating arrangements, faculty duty charts and printable forms.
+The system processes the configured examination information and organizes the required examination schedules, seating arrangements, faculty duty charts and printable forms. 
 
 ---
 
