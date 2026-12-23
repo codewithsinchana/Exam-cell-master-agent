@@ -12,7 +12,7 @@ Instead of manually preparing multiple examination documents, users can simply e
 
 The system processes the configured examination information and organizes the required examination schedules, seating arrangements, faculty duty charts and printable forms. 
 
----
+--- 
 
 ## Table of Contents :   
 
